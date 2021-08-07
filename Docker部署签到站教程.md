@@ -179,6 +179,6 @@
 
 其他站点配置请参考 [配置说明][2]
 
-[1]:https://gitee.com/a76yyyy/qiandao
+[1]:https://github.com/binux/qiandao
 [2]:https://gitee.com/a76yyyy/qiandao/blob/master/README.md
 [3]:https://gitee.com/a76yyyy/qiandao/blob/master/Dockerfile
